@@ -1,0 +1,14 @@
+.claude/settings.json
+  h_77a36507f617f9 3,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9268a773a9bd885b7dfb0f11ff255a65892a61e5",
+  "prompts": {},
+  "humans": {
+    "h_77a36507f617f9": {
+      "author": "Meryll Dindin <merylldin@gmail.com>"
+    }
+  }
+}
